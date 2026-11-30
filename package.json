@@ -1,0 +1,21 @@
+{
+  "name": "easypanel-deploy-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP com login OAuth 2.1 para ver status e logs e redisparar deploys de um projeto do EasyPanel",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "zod": "4.6.5"
+  }
+}
